@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shia Online Quran Academy | Al Zahra</title>
+
+<meta name="description" content="Learn Quran online with qualified Shia male and female teachers. One-to-one Quran classes for kids, adults and sisters worldwide. Free trial available.">
+
+<link rel="canonical" href="https://www.shiaonlinequranclass.com/">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #24352c;
+    line-height: 1.7;
+    background: #fff;
+}
+
+header {
+    background: #064e3b;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #064e3b, #08785a);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 20px auto;
+    max-width: 700px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #123b2d;
+    padding: 13px 27px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #065f46;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #f2f8f4;
+    padding: 27px;
+    border-radius: 12px;
+    border-bottom: 3px solid #d4af37;
+}
+
+.card h3 {
+    color: #065f46;
+    margin-bottom: 12px;
+}
+
+.about {
+    background: #f5f8f5;
+}
+
+footer {
+    background: #063b2e;
+    color: white;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+footer a {
+    color: #e5c65b;
+}
+
+@media(max-width:650px) {
+    header {
+        justify-content: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Al Zahra Quran Academy</div>
+    <nav>
+        <a href="https://www.shiaonlinequranclass.com/">Home</a>
+        <a href="https://www.shiaonlinequranclass.com/about-us.html">About</a>
+        <a href="https://www.shiaonlinequranclass.com/shia-quran-tafseer.html">Courses</a>
+        <a href="https://www.shiaonlinequranclass.com/shia-quran-classes-for-kids.html">Teachers</a>
+        <a href="https://www.shiaonlinequranclass.com/contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Shia Online Quran Academy</h1>
+    <p>
+        Learn the Holy Quran Online with Qualified Shia
+        Male and Female Teachers. Personalized Classes
+        for Kids, Adults and Sisters Worldwide.
+    </p>
+    <a class="btn" href="https://wa.me/923041435125">
+        Start Free Trial
+    </a>
+</div>
+
+<section class="about" id="about">
+    <h2>About <a href="https://www.shiaonlinequranclass.com"> Al Zahra Shia Online Quran Academy </a></h2>
+    <p>
+        Al Zahra Shia Online Quran Academy provides
+        authentic Quran education and Islamic studies
+        through qualified Shia Quran tutors. We offer
+        personalized one-to-one online classes for
+        students around the world.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Our Online Quran Courses</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Yasarnal Quran Qaida</h3>
+            <p>Learn Arabic letters and Quran reading from the beginning.</p>
+        </div>
+
+        <div class="card">
+            <h3>Quran with Tajweed</h3>
+            <p>Improve Quran recitation with proper Tajweed rules.</p>
+        </div>
+
+        <div class="card">
+            <h3>Quran Memorization</h3>
+            <p>Memorize the Holy Quran with qualified teachers.</p>
+        </div>
+
+        <div class="card">
+            <h3>Quran Translation & Tafseer</h3>
+            <p>Understand Quranic verses and their meanings.</p>
+        </div>
+
+        <div class="card">
+            <h3>Islamic Studies</h3>
+            <p>Learn Shia Fiqh, Ahlulbayt teachings and Islamic history.</p>
+        </div>
+
+        <div class="card">
+            <h3>Female Quran Teachers</h3>
+            <p>Comfortable online Quran learning for sisters and children.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="teachers">
+    <h2>Qualified Shia Quran Teachers</h2>
+    <p>
+        Learn individually with experienced male and female
+        Quran tutors. Flexible scheduling and worldwide
+        online classes are available.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Start Your Free Trial Today</h2>
+    <p>Join our online Quran classes and begin your Quran learning journey.</p>
+    <a class="btn" href="https://www.shiaonlinequranclass.com/">
+        Visit Our Academy
+    </a>
+    <br>
+    <a class="btn" href="https://shiaonlinequrancenter.com/">
+        Visit Quran Center
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Al Zahra Shia Online Quran Academy</p>
+    <p>Online Quran Classes for Students Worldwide</p>
+    <p>
+        <a href="https://www.shiaonlinequranclass.com/">
+            www.shiaonlinequranclass.com
+        </a>
+    </p>
+</footer>
+
+</body>
+</html>
